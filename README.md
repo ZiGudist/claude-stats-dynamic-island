@@ -58,7 +58,7 @@ The island knows a session is waiting on you by reading only the **tail** of eac
 Builds locally — no Gatekeeper friction — installs to `/Applications`, launches, and registers itself to open at login:
 
 ```sh
-git clone https://github.com/Ziadabdelsalam/claude-stats-dynamic-island.git
+git clone https://github.com/ZiGudist/claude-stats-dynamic-island.git
 cd claude-stats-dynamic-island
 bash scripts/install.sh
 ```
@@ -67,7 +67,7 @@ Toggle the login item any time: right-click the menu bar figure → **Launch at 
 
 ### Prebuilt app
 
-Grab `ClaudeStats.app.zip` from [Releases](https://github.com/Ziadabdelsalam/claude-stats-dynamic-island/releases) (Apple Silicon), unzip, move to `/Applications`, then clear the quarantine flag once (the app is ad-hoc signed, not notarized):
+Grab `ClaudeStats.app.zip` from [Releases](https://github.com/ZiGudist/claude-stats-dynamic-island/releases) (Apple Silicon), unzip, move to `/Applications`, then clear the quarantine flag once (the app is ad-hoc signed, not notarized):
 
 ```sh
 xattr -cr /Applications/ClaudeStats.app
